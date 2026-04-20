@@ -1,3 +1,42 @@
 <resources>
-    <string name="app_name">lab4</string>
+    <string name="app_name">Город</string>
+    <string name="cat_coffee">Кофейни</string>
+    <string name="cat_parks">Парки</string>
+    <string name="cat_restaurants">Рестораны</string>
+    <string name="cat_about">О городе</string>
+
+    <string name="coffee_1">Surf Coffee</string>
+    <string name="desc_coffee_1">Уютное место с серферской атмосферой и лучшим латте.</string>
+    <string name="coffee_2">Skuratov Coffee</string>
+    <string name="desc_coffee_2">Брю-бар с холодным кофе и минималистичным дизайном.</string>
+    <string name="coffee_3">Starbucks</string>
+    <string name="desc_coffee_3">Классика мирового уровня с сезонными напитками.</string>
+    <string name="coffee_4">DoubleB</string>
+    <string name="desc_coffee_4">Спешелти кофе для истинных ценителей вкуса.</string>
+    <string name="coffee_5">Кофемания</string>
+    <string name="desc_coffee_5">Премиальный сервис и отличные завтраки.</string>
+
+    <string name="park_1">Центральный парк</string>
+    <string name="desc_park_1">Огромная зеленая зона для прогулок и пикников.</string>
+    <string name="park_2">Парк Горького</string>
+    <string name="desc_park_2">Место для активного отдыха, велодорожек и выставок.</string>
+    <string name="park_3">Зарядье</string>
+    <string name="desc_park_3">Современный ландшафтный парк с парящим мостом.</string>
+    <string name="park_4">Сокольники</string>
+    <string name="desc_park_4">Старейший парк с богатой историей и фонтанами.</string>
+    <string name="park_5">ВДНХ</string>
+    <string name="desc_park_5">Выставочный комплекс с уникальной архитектурой.</string>
+
+    <string name="rest_1">White Rabbit</string>
+    <string name="desc_rest_1">Высокая кухня с панорамным видом на центр города.</string>
+    <string name="rest_2">Twins Garden</string>
+    <string name="desc_rest_2">Бережное отношение к локальным продуктам с фермы.</string>
+    <string name="rest_3">Пушкинъ</string>
+    <string name="desc_rest_3">Ресторан русской дворянской кухни в историческом здании.</string>
+    <string name="rest_4">Black Star Burger</string>
+    <string name="desc_rest_4">Сочные бургеры в черных перчатках.</string>
+    <string name="rest_5">Probka</string>
+    <string name="desc_rest_5">Лучшая итальянская паста и домашнее вино.</string>
+    <string name="about_city_title">О нашем городе</string>
+    <string name="about_city_description">Добро пожаловать! Наш город — это место с богатой историей, удивительной архитектурой и гостеприимными людьми. Здесь вы найдете лучшие парки для прогулок и самые уютные кофейни.</string>
 </resources>
